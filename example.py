@@ -1,0 +1,23 @@
+import mymathlib as m
+
+v1 = m.algebra.Vector(1, 2, 3)
+v2 = m.algebra.Vector(4, 5, 6)
+print(v1.dot(v2))          
+print(v1.cross(v2))       
+A = m.algebra.Matrix([[2, 1], [1, 3]])
+b = m.algebra.Vector(5, 10)
+x = m.linear_algebra.gauss_solve(A, b)
+print(x)                   
+area = m.calculus.simpson(lambda x: x**2, 0, 1)
+print(area)
+data = [2, 4, 4, 4, 5, 5, 7, 9]
+print(m.statistics.mean(data))   
+print(m.statistics.std(data))      
+print(m.statistics.normal_cdf(1.96)) 
+print(m.number_theory.sieve(30))   
+print(m.number_theory.factorize(360)) 
+print(m.number_theory.chinese_remainder([2, 3], [3, 5]))  
+print(m.geometry.triangle_area(3, 4, 5)) 
+print(m.geometry.sphere_volume(1))    
+print(m.special.gamma(5))              
+print(m.special.legendre_p(3, 0.5))       
